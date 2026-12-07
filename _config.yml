@@ -57,7 +57,8 @@ exclude:
   - LICENSE
   - USER-GUIDE.md
   - START-HERE.md
-  - docs/  - HOWTO.md
+  - docs/
+  - HOWTO.md
   - SEO-STRATEGY.md
   - AGENTS.md
   - CLAUDE.md
