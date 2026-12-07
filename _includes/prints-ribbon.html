@@ -3,6 +3,8 @@
   !!! Humans (or AI): if you change this file, update the README too!
 {%- endcomment -%}
 
+{%- comment -%} On/off switch: show_prints_ribbon in _config.yml {%- endcomment -%}
+{%- if site.show_prints_ribbon -%}
 {%- assign _in_prints = page.url | slice: 0, 8 -%}
 {%- unless _in_prints == "/prints/" or page.url == "/gallery/" -%}
   {%- comment -%}
@@ -85,3 +87,4 @@
   });
 </script>
 {%- endunless -%}
+{%- endif -%}

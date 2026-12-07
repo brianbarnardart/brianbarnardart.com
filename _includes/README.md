@@ -171,6 +171,9 @@ Use it with `capture`:
 ### `prints-ribbon.html`
 
 The fixed **Get Prints** call-to-action ribbon plus its show/hide script.
+Switched on or off site-wide by `show_prints_ribbon:` in `_config.yml`
+(`false` hides it everywhere; `assets/main.scss` also drops the bottom
+padding reserved for it).
 Included by both `default.html` and `404.html`. Hidden on `/gallery/`, on
 `/prints/`, and automatically on every page under `/prints/` (all print
 category pages, present and future).

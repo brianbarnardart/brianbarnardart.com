@@ -7,6 +7,11 @@ url: "https://brianbarnardart.com"
 baseurl: ""
 lang: en-US
 
+# The "Get Prints" ribbon that slides in at the bottom of most pages.
+# false = hidden everywhere (the /prints/ pages themselves still work).
+# true  = shown again.  Nothing else needs to change to switch it back on.
+show_prints_ribbon: false
+
 # Author info used by the minima theme
 author: Brian Barnard
 

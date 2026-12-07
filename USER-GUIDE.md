@@ -265,6 +265,13 @@ The main `/prints/` page lists every category automatically. And if any page
 on the site has the same final URL word (e.g. a page at `/interests/turtles/`),
 its **Get Prints** ribbon will point at `/prints/turtles/` automatically.
 
+### Turn the "Get Prints" ribbon off (or back on)
+
+Useful when prints are delayed or out of stock. In `_config.yml`, find
+`show_prints_ribbon:` and set it to `false` to hide the ribbon everywhere, or
+`true` to bring it back. The `/prints/` pages keep working either way; they
+just aren't advertised on every page.
+
 ### Add a painting to the Gallery
 
 1. Upload the image to `assets/paintings/` with a lowercase, hyphenated name,

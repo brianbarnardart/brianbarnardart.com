@@ -7,7 +7,8 @@
 
 :root {
   // Reserve space for the fixed "Get Prints" ribbon so it never covers footer links.
-  --prints-ribbon-clearance: 2.75rem;
+  // (No space needed when the ribbon is switched off in _config.yml.)
+  --prints-ribbon-clearance: {% if site.show_prints_ribbon %}2.75rem{% else %}0rem{% endif %};
 }
 
 // ── Global background ───────────────────────────────────────────────────────
